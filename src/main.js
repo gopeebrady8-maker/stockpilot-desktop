@@ -6,7 +6,7 @@ const path = require('path');
 const fs = require('fs');
 
 // www.holdbay.com is the home of Holdbay. Until that domain is connected, the app uses the Netlify address.
-const APP_URLS = ['https://www.holdbay.com/', 'https://stockpilot-btdesign.netlify.app/'];
+const APP_URLS = ['https://holdbay.app/', 'https://stockpilot-btdesign.netlify.app/'];
 let APP_URL = APP_URLS[0];
 // Sites the window itself may show (sign-in redirects stay in the app; everything else opens in the browser).
 const ALLOWED_ORIGINS = new Set(APP_URLS.map((u) => new URL(u).origin));

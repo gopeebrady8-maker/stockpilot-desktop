@@ -1,13 +1,9 @@
 {
   "name": "holdbay-desktop",
   "productName": "Holdbay",
-  "version": "1.1.0",
+  "version": "1.1.2",
   "description": "Holdbay by BT Design: inventory management for Windows and macOS.",
-  "author": {
-    "name": "BT Design",
-    "email": "info@btdesign.co.za",
-    "url": "https://btdesign.co.za"
-  },
+  "author": { "name": "BT Design", "email": "info@btdesign.co.za", "url": "https://btdesign.co.za" },
   "homepage": "https://btdesign.co.za",
   "license": "UNLICENSED",
   "private": true,
@@ -29,40 +25,14 @@
     "appId": "za.co.btdesign.holdbay",
     "productName": "Holdbay",
     "copyright": "© BT Design",
-    "directories": {
-      "output": "dist",
-      "buildResources": "build"
-    },
-    "files": [
-      "src/**/*",
-      "package.json"
-    ],
+    "directories": { "output": "dist", "buildResources": "build" },
+    "files": ["src/**/*", "package.json"],
     "artifactName": "Holdbay-${version}-${os}-${arch}.${ext}",
-    "publish": [
-      {
-        "provider": "github",
-        "owner": "gopeebrady8-maker",
-        "repo": "stockpilot-desktop",
-        "releaseType": "draft"
-      }
-    ],
+    "publish": [{ "provider": "github", "owner": "gopeebrady8-maker", "repo": "stockpilot-desktop", "releaseType": "draft" }],
     "mac": {
       "category": "public.app-category.business",
       "icon": "build/icon.png",
-      "target": [
-        {
-          "target": "dmg",
-          "arch": [
-            "universal"
-          ]
-        },
-        {
-          "target": "zip",
-          "arch": [
-            "universal"
-          ]
-        }
-      ],
+      "target": [{ "target": "dmg", "arch": ["universal"] }, { "target": "zip", "arch": ["universal"] }],
       "hardenedRuntime": true,
       "gatekeeperAssess": false,
       "entitlements": "build/entitlements.mac.plist",
@@ -72,21 +42,10 @@
         "NSMicrophoneUsageDescription": "Holdbay does not record audio."
       }
     },
-    "dmg": {
-      "title": "Holdbay ${version}",
-      "artifactName": "Holdbay-${version}-mac.dmg"
-    },
+    "dmg": { "title": "Holdbay ${version}", "artifactName": "Holdbay-${version}-mac.dmg" },
     "win": {
       "icon": "build/icon.png",
-      "target": [
-        {
-          "target": "nsis",
-          "arch": [
-            "x64",
-            "arm64"
-          ]
-        }
-      ]
+      "target": [{ "target": "nsis", "arch": ["x64", "arm64"] }]
     },
     "nsis": {
       "oneClick": false,
